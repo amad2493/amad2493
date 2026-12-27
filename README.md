@@ -14,9 +14,9 @@ I am currently looking for a **16-week IT Support / Desktop Technician Internshi
 ## Featured Repositories
 
 - [IT-Support-Troubleshooting-Notes-Dec2026](https://github.com/amad2493/IT-Support-Troubleshooting-Notes-Dec2026) *(Dec 2026)*: Practical helpdesk checklists covering Windows USB installation, basic network triage, NVMe SSD upgrades, and SQL Server Express ODBC setup.
-- [BersihKu-Laundry-System-Dec2026](https://github.com/amad2493/BersihKu-Laundry-System-Dec2026) *(Completed Dec 2026)*: Java Swing desktop laundry management system demonstrating Object-Oriented Programming principles (UNITAR ITWD2054).
-- [S5-ITID2074-Internet-Programming-ASSIGNMENT2-Jul2026](https://github.com/amad2493/S5-ITID2074-Internet-Programming-ASSIGNMENT2-Jul2026) *(Completed Jul 2026)*: Serenity Yoga Centre multi-page PHP/HTML/CSS/JS website (UNITAR ITID2074 Assignment 2).
-- [BiteBatch-Ordering-System-Apr2026](https://github.com/amad2493/BiteBatch-Ordering-System-Apr2026) *(Completed Apr 2026)*: Synchronized web-based canteen ordering prototype (UNITAR Project Paper, ITWD2804) built with Python Flask, HTML/CSS, and Microsoft SQL Server.
+- [S6-ITWD2054-BersihKu-Laundry-System-Dec2026](https://github.com/amad2493/S6-ITWD2054-BersihKu-Laundry-System-Dec2026) *(Sem 6, Completed Dec 2026)*: Java Swing desktop laundry management system demonstrating Object-Oriented Programming principles (UNITAR ITWD2054).
+- [S5-ITID2074-Internet-Programming-ASSIGNMENT2-Jul2026](https://github.com/amad2493/S5-ITID2074-Internet-Programming-ASSIGNMENT2-Jul2026) *(Sem 5, Completed Jul 2026)*: Serenity Yoga Centre multi-page PHP/HTML/CSS/JS website (UNITAR ITID2074 Assignment 2).
+- [S4-ITWD2804-BiteBatch-Ordering-System-Apr2026](https://github.com/amad2493/S4-ITWD2804-BiteBatch-Ordering-System-Apr2026) *(Sem 4, Completed Apr 2026)*: Synchronized web-based canteen ordering prototype (UNITAR Project Paper, ITWD2804) built with Python Flask, HTML/CSS, and Microsoft SQL Server.
 
 ## Contact
 
