@@ -17,6 +17,7 @@ I am currently looking for a **16-week IT Support / Desktop Technician Internshi
 - [S6-ITWD2054-BersihKu-Laundry-System-Dec2026](https://github.com/amad2493/S6-ITWD2054-BersihKu-Laundry-System-Dec2026) *(Sem 6, Completed Dec 2026)*: Java Swing desktop laundry management system demonstrating Object-Oriented Programming principles (UNITAR ITWD2054).
 - [S5-ITID2074-Internet-Programming-ASSIGNMENT2-Jul2026](https://github.com/amad2493/S5-ITID2074-Internet-Programming-ASSIGNMENT2-Jul2026) *(Sem 5, Completed Jul 2026)*: Serenity Yoga Centre multi-page PHP/HTML/CSS/JS website (UNITAR ITID2074 Assignment 2).
 - [S4-ITWD2804-BiteBatch-Ordering-System-Apr2026](https://github.com/amad2493/S4-ITWD2804-BiteBatch-Ordering-System-Apr2026) *(Sem 4, Completed Apr 2026)*: Synchronized web-based canteen ordering prototype (UNITAR Project Paper, ITWD2804) built with Python Flask, HTML/CSS, and Microsoft SQL Server.
+- [S3-ITID2064-Database-Group8-Hotel-Booking-Nov2025](https://github.com/amad2493/S3-ITID2064-Database-Group8-Hotel-Booking-Nov2025) *(Sem 3, Completed Nov 2025)*: Database (ITID2064) Group 8 Hotel Booking System Portal demo with HTML/Tailwind UI and Flask/MySQL backend prototype.
 
 ## Contact
 
